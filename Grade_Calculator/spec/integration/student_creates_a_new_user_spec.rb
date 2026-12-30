@@ -3,7 +3,7 @@ require 'rails_helper.rb'
 
 feature"Student creates a user" do
     scenario "Student succesfully creates a new user from the homepage" do
-        visit users_new_path
+        visit signup_path
         expect(page).to have_content("Class Grade Calculator")
         fill_in "user[studentName]", with: "Kevin Donovan"
         fill_in "user[email]", with: "email@email.com"

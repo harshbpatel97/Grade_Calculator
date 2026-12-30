@@ -1,24 +1,18 @@
-# README
+# Class Grade Calculator
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+A Rails app for working out a class grade from assignment scores and weights.
 
-Things you may want to cover:
+## Setup
 
-* Ruby version
+Needs Ruby 3.3 or later.
 
-* System dependencies
+    bundle install
+    bin/rails db:setup
+    bin/rails server
 
-* Configuration
+Then open http://localhost:3000.
 
-* Database creation
+## Tests
 
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+    bundle exec rspec
+    bundle exec cucumber

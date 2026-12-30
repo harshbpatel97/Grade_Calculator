@@ -9,7 +9,7 @@ feature"Student logs ous of session" do
         User.create!(:studentName=>"Kevin Donovan", :email=>"email@email.com", :password=>"1234", :password_confirmation=>"1234", :schoolName=>"UNCC")
         click_button "Login"
         expect(page).to have_content("Hello, Kevin Donovan!! UNCC")
-        click_link "Log Out"
+        click_button "Log Out"
         expect(page).to have_content("Please sign-up to use the calculator.")
     end
 end

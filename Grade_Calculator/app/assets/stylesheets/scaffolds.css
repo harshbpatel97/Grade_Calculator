@@ -12,10 +12,8 @@ td {
   padding: 0 5px 7px;
 }
 
-div {
-  &.field, &.actions {
-    margin-bottom: 10px;
-  }
+div.field, div.actions {
+  margin-bottom: 10px;
 }
 
 #notice {
@@ -35,21 +33,21 @@ div {
   margin-bottom: 20px;
   color: black;
   background-color: #f0f0f0;
+}
 
-  h2 {
-    text-align: left;
-    font-weight: bold;
-    padding: 5px 5px 5px 15px;
-    font-size: 12px;
-    margin: -7px -7px 0;
-    background-color: #c00;
-    color: #fff;
-  }
+#error_explanation_signup h2 {
+  text-align: left;
+  font-weight: bold;
+  padding: 5px 5px 5px 15px;
+  font-size: 12px;
+  margin: -7px -7px 0;
+  background-color: #c00;
+  color: #fff;
+}
 
-  ul li {
-    font-size: 12px;
-    list-style: square;
-  }
+#error_explanation_signup ul li {
+  font-size: 12px;
+  list-style: square;
 }
 
 #error_explanation_login {
@@ -59,21 +57,21 @@ div {
   margin-bottom: 20px;
   color: black;
   background-color: #f0f0f0;
+}
 
-  h2 {
-    text-align: left;
-    font-weight: bold;
-    padding: 5px 5px 5px 15px;
-    font-size: 12px;
-    margin: -7px -7px 0;
-    background-color: #c00;
-    color: #fff;
-  }
+#error_explanation_login h2 {
+  text-align: left;
+  font-weight: bold;
+  padding: 5px 5px 5px 15px;
+  font-size: 12px;
+  margin: -7px -7px 0;
+  background-color: #c00;
+  color: #fff;
+}
 
-  ul li {
-    font-size: 12px;
-    list-style: square;
-  }
+#error_explanation_login ul li {
+  font-size: 12px;
+  list-style: square;
 }
 
 label {

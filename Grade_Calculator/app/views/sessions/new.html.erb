@@ -23,8 +23,8 @@
             Please login to use the calculator.
         </p>
         <div class="formDiv">
-                <%= form_with model: @user, local: true, :class=> "studentInfo", url: sessions_path do |form| %>
-                    <% if flash.any? %>
+                <%= form_with url: sessions_path, local: true, :class=> "studentInfo" do |form| %>
+                    <% if flash[:alert] %>
                             <div id="error_explanation_login">
                               <h2>Errors prohibited from logging in: </h2>
                               <ul>
@@ -40,7 +40,7 @@
                     <br><br>
                     <%= form.submit("Login", :class=>"submitButton") %>
                     &nbsp; &nbsp;
-                    <%= link_to 'Back', users_new_path, :class=> "otherButton" %>
+                    <%= link_to 'Back', signup_path, :class=> "otherButton" %>
                 <% end %>
         </div>
         <div>
