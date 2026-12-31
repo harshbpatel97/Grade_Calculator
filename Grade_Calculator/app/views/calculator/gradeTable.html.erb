@@ -19,11 +19,11 @@
     <div class="content">
         <h1 class="titleText">Previous Log</h1>
         <div class="topright">
-            <%= link_to 'Log Out', sessions_destroy_path, :class=> "otherButton" %>
+            <%= button_to 'Log Out', logout_path, method: :delete, :class=> "otherButton" %>
             <p>Hello, <%= current_user.studentName%>!!<br>
             <%= current_user.schoolName %></p>
         </div>
-        <% User.find(session[:user_id]).grades.each do |grade| %>
+        <% current_user.grades.each do |grade| %>
         <div id="leftSideTable">
             <div id="assignments">
               <p class="columnTitle">Assignment</p>

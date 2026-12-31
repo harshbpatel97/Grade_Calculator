@@ -1,40 +1,20 @@
 module SessionsHelper
     def login(user)
-        session[:user_id] = user.id;
+        # A fresh session stops a session id obtained before login from being reused
+        reset_session
+        session[:user_id] = user.id
     end
-    
-    def remember(user)
-        user.remember
-        cookies.permanent.signed[:user_id] = user.id
-        cookies.permanent.signed[:remember_token] = user.remember_token
-    end
-    
-    def forget(user)
-        user.forget
-        cookies.delete(:user_id)
-        cookies.delete(:remember_token)
-    end
-    
+
     def current_user
-        if(user_id = session[:user_id])
-            @current_user = User.find_by(id: user_id)
-        else (user _id = cookies.signed[:user_id])
-            user = User.find_by(id: user_id)
-            if(user && user.authenticated?(cookies[:remember_token]))
-                login user
-                @current_user = user
-            end
-        end
+        @current_user ||= User.find_by(id: session[:user_id]) if session[:user_id]
     end
-    
+
     def sign_in?
-        !(current_user.nil?)
+        !current_user.nil?
     end
-    
+
     def logout
-        forget(current_user)
-        session.delete(:user_id)
+        reset_session
         @current_user = nil
     end
-    
 end

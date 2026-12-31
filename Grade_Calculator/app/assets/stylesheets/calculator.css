@@ -1,0 +1,9 @@
+.topright {
+  position: absolute;
+  right: 5px;
+  top: 5px;
+  font-size: 14px;
+  color: #EEEEEE;
+  text-align: right;
+}
+
